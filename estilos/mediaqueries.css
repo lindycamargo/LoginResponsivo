@@ -1,0 +1,71 @@
+/* Breakpoints
+
+Pequenas telas: até 600px
+Smartphones: de 600px até 768px;
+tablet: de 768px até 992px;
+desktop: de 992px até 1200px;
+grandes telas: acima de 1200px
+*/
+
+/* Breakpoint tablet */
+
+:root{
+    --cor-branca: #fff;
+    --cor-marrom: #523723;
+    --cor-marrom-claro: #fffee2;
+    --cor-marrom-escuro: #6a2b07;
+    --cor-laranja: #ff7a1c;
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    body{
+        background-image: linear-gradient(to bottom, var(--cor-laranja), var(--cor-marrom-escuro));
+    }
+    #login {
+        width: 80%;
+        height: 350px;
+        transition: width 0.5s, height 0.5s;
+        transition-timing-function: ease;
+    }
+
+    #imagem{
+        float: left;
+        width: 40%;
+        height: 100%;
+        background-position: center;
+    }
+
+    #formulario{
+        float: right;
+        width: 60%;
+        height: 100%;
+    }
+    
+}
+
+@media screen and (min-width: 992px) {
+    body{
+        background-image: linear-gradient(to bottom, var(--cor-laranja), var(--cor-marrom-escuro));
+    }
+    #login {
+        width: 950px;
+        height: 390px;
+        transition: width 0.5s, height 0.5s;
+        transition-timing-function: ease;
+    }
+
+    #imagem{
+        float: right;
+        width: 50%;
+        height: 100%;
+        background-position: center;
+    }
+
+    #formulario{
+        float: left;
+        width: 50%;
+        
+    }
+
+}
